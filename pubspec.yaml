@@ -1,0 +1,31 @@
+name: weather_app
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.1.3<4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.8.0+1
+  flutter_bloc: ^9.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4 # ✅ الحزمة في مكانها الصحيح
+
+flutter_launcher_icons: # ✅ المفتاح الرسمي المحدث
+  android: true
+  ios: true
+  image_path: "assets/images/weather_icon.png"
+  remove_alpha_ios: true # ⚠️ إزالة الشفافية لتوافق App Store
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
